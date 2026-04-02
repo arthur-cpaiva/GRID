@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhando com Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container-da-pagina">
+        <header class="cabecalho">
+            <h1>Aprendendo CSS Grid layout</h1>
+        </header>
+        <aside class="menu-lateral">
+            <h3>Conceitos</h3>
+            <ul>
+                <li>O que é Grid</li>
+                <li>Container e Itens</li>
+                <li>Colunas e Linhas</li>
+                <li>A unidade 'fr'</li>
+                <li>Propriedade 'gap'</li>
+            </ul>
+        </aside>
+
+        <main class="conteudo-principal">
+            <h2>O que é o CSS Grid?</h2>
+            <p>O CSS Grid é um sistema de layout bidimensional (linhas E colunas), diferente do Flexbox que é
+                unidimensional. Pense no Grid como um "tabuleiro" onde você pode posicionar seus elementos com total
+                precisão. Para começar, aplicamos <strong>display: grid</strong>; ao elemento pai (o "contêiner").</p>
+
+            <h3>Definindo Colunas e Linhas</h3>
+            <p>As propriedades mais importantes são <strong>grid-template-columns e grid-template-rows</strong>. Elas
+                definem a estrutura do nosso "tabuleiro".
+                A unidade fr (fração) é muito útil, pois representa uma fração do espaço disponível no contêiner.</p>
+            <hr>
+            <h3>Demonstração Prática</h3>
+            <p>Abaixo, temos um contêiner com <strong>display: grid; e gap: 15px;</strong>. Ele foi definido com 3
+                colunas de larguras iguais (<strong>grid-template-columns: 1fr 1fr 1fr;</strong>). Veja como podemos
+                manipular os itens
+                dentro dele:</p>
+
+            <div class="grade-demonstracao">
+                <div class="item-grade">Item 1</div>
+                <div class="item-grade item-largo">Item 2(ocupa 2 Colunas)</div>
+                <div class="item-grade">Item 3</div>
+                <div class="item-grade">Item 4</div>
+                <div class="item-grade item-alto">Item 5(ocupa 2 Linhas)</div>
+                <div class="item-grade">Item 6</div>
+                <div class="item-grade">Item 7</div>
+
+
+            </div>
+
+
+        </main>
+
+        <footer class="rodape">
+            <p>CSS Grid torna a criação de layouts complexos muito mais simples</p>
+        </footer>
+
+
+
+
+
+
+
+
+
+    </div>
+
+</body>
+
+</html>
