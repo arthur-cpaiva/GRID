@@ -1,0 +1,58 @@
+body {
+ margin: 0;
+ font-family: Arial;
+}
+/* GRID PRINCIPAL */
+.grid-container {
+ display:grid;
+ grid-template-areas:
+ "header header"
+ "menu conteudo"
+ "footer footer";
+ grid-template-columns: 200px 1fr;
+ grid-template-rows: auto 1fr auto;
+}
+/* HEADER */
+.header {
+ grid-area: header;
+ background-color: #0000FF; /* Azul */
+ color: #FFFFFF; /* Branco */
+ padding: 20px;
+ text-align: center;
+}
+/* MENU */
+.menu {
+ grid-area:auto;
+ background-color: #008000; /* Verde */
+ color: #FFFFFF;
+ padding: 20px;
+}
+/* CONTEÚDO */
+.conteudo {
+ grid-area: conteudo;
+ background-color: #F5F5F5; /* Cinza claro */
+ padding: 20px;
+}
+/* FOOTER */
+.footer {
+ grid-area: footer;
+ background-color: #000000; /* Preto */
+ color: #FFFFFF;
+ text-align: center;
+ padding: 15px;
+}
+/* GRID INTERNO (CARDS) */
+.cards {
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ gap: 15px;
+ margin-top: 20px;
+}
+/* CARDS */
+.card {
+ padding: 30px;
+ text-align: center;
+ font-weight: bold;
+ border-radius: 8px;
+ border: 2px solid #000000;
+}
