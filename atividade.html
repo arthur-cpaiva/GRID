@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhando com display: grid</title>
+    <link rel="stylesheet" href="atividade.css">
+</head>
+
+<body>
+    <div class="grid-container">
+        <header class="header">
+        <h1>Trabalhando com display:GRID</h1>
+        </header>
+
+        <aside class="menu">
+            <h2>Menu</h2>
+            <a href="#">Inicio</a>
+            <a href="#">Contato</a>
+            <a href="#">Sobre</a>
+        </aside>
+
+        <main class="conteudo">
+            <h2>O que é o display:grid?</h2>
+            <p><code>display: grid</code> é uma propriedade CSS que transforma um elemento HTML em um contêiner de grade
+                (grid
+                container), permitindo organizar seus filhos diretos em linhas e colunas estruturadas. É uma ferramenta
+                poderosa para criar layouts bidimensionais (2D) complexos e responsivos, controlando o posicionamento
+                horizontal e vertical de elementos simultaneamente.</p>
+                <hr>
+            <h2>Principais Características e Exemplos de Uso</h2>
+            <div class="cards">
+                <div class="card"><strong>Contêiner e Itens:</strong> O pai se torna o grid e os filhos se tornam "grid items".</div>
+                <div class="card"><strong>Colunas e Linhas:</strong> Define-se com <code>grid-template-columns</code> (ex:
+                    grid-template-columns: 1fr
+                    1fr 1fr; para 3 colunas iguais) e <code>grid-template-rows</code></div>
+                <div class="card"><strong>Espaçamento:</strong> Fácil controle de gaps entre itens com a propriedade <code>gap</code>
+                </div>
+                <div class="card-posicionamento"><strong>Posicionamento Direto:</strong> Permite definir áreas com <code>grid-template-areas</code>,
+                    facilitando o layout de sites (header, footer, sidebar).</div>
+                <div class="card-unidade"><strong>Unidades:</strong> Uso comum da unidade <code>fr</code>(fração do espaço livre).</div>
+            </div>
+        </main>
+
+        <footer class="rodape">&copy;Todos os direitos reservados</footer>
+
+
+    </div>
+
+</body>
+
+</html>
